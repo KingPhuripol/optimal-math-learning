@@ -1,0 +1,6 @@
+_private/
+.DS_Store
+.env*
+node_modules/
+*.csv
+.claude/

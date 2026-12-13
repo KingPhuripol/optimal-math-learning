@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper.
+title: Optimal Mathematics Learning (OML)
+type: software
+authors:
+  - {family-names: Polasa, given-names: Phurinat, orcid: "https://orcid.org/0009-0002-8836-8338"}
+preferred-citation:
+  type: conference-paper
+  title: "An Online Mathematics Learning Platform for Thai Student Based on a 5-levels Math Problem Difficulty Model"
+  authors:
+    - {family-names: Rodjananant, given-names: Narabodee, orcid: "https://orcid.org/0009-0000-0438-1291"}
+    - {family-names: Polasa, given-names: Phurinat, orcid: "https://orcid.org/0009-0002-8836-8338"}
+    - {family-names: Kritsuthikul, given-names: Nattapol, orcid: "https://orcid.org/0000-0003-0490-2151"}
+  collection-title: "Proceedings of the 33rd International Conference on Computers in Education"
+  publisher:
+    name: Asia-Pacific Society for Computers in Education
+  year: 2025
+  doi: 10.58459/icce.2025.6091
