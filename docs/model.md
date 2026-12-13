@@ -58,5 +58,5 @@ No code was copied from these projects.
 | Choosing the most informative question | [catsim](https://github.com/douglasrizzo/catsim) |
 | Estimating difficulty from answers | [GIRTH](https://github.com/eribean/girth), [py-irt](https://github.com/nd-ball/py-irt) |
 | Generating problems with known answers | [mathgenerator](https://github.com/lukew3/mathgenerator), [mathematics_dataset](https://github.com/google-deepmind/mathematics_dataset) |
-| Wrong choices that reveal a misconception | [Eedi](https://eedi.com/blog/from-wrong-answers-to-real-insights-how-we-used-a-kaggle-challenge-to-map-student-misconceptions) |
+| Wrong choices that reveal a misconception | [Eedi](https://www.kaggle.com/competitions/eedi-mining-misconceptions-in-mathematics) |
 | Worked steps in an open tutor | [OATutor](https://github.com/CAHLR/OATutor) |
