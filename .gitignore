@@ -4,3 +4,5 @@ _private/
 node_modules/
 *.csv
 .claude/
+library/data/
+.impeccable/

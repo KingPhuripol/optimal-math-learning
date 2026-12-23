@@ -32,6 +32,8 @@ The five levels start at b = −2, −1, 0, 1 and 2. **This even spacing is an a
 - **Practice:** the level closest to a 70% chance of success, using the problem type seen least.
 - **After a miss in practice:** the same type returns after three other questions, with new numbers. It returns once; if it is missed again, the level is left to drop. Misses during placement do not return.
 
+Placement ends at level 4 at most. Eight right answers in a row are not enough evidence for level 5, so a strong student gets there by practising: three more right answers after a perfect placement.
+
 The level shown to the student is the highest one whose difficulty is at or below θ.
 
 ## Calibrating

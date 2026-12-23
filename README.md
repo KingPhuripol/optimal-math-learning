@@ -7,7 +7,7 @@ OML is a maths practice page for Thai lower-secondary students (ม.1-3). It fin
 <img src="docs/assets/practice.png" alt="A trigonometry question in Thai. The student subtracted two sides instead of using the Pythagorean theorem. The page names that mistake and shows three steps. At the right, a diver hangs at level 3 of 5 in a column of sea.">
 
 > **This is a new implementation, written in December 2026 from the published paper.**
-> The study's problem bank and student data are no longer available. This version has not been tested with students, and its problems and explanations still need a maths teacher's review.
+> It does not use the study's problem bank or student data. This version has not been tested with students, and its problems and explanations still need a maths teacher's review.
 
 ## What changed since the paper
 
@@ -15,7 +15,7 @@ OML is a maths practice page for Thai lower-secondary students (ม.1-3). It fin
 |---|---|---|
 | Difficulty | 5 levels, Table 1 | The same 5 levels, applied by code |
 | Choosing questions | From the level found in the pre-test | Updated after every answer |
-| Problems | Collected from other sources | 30 generators with new numbers each time |
+| Problems | Collected from other sources | 30 generators that draw new numbers. Most have many versions; the smallest has 7 |
 | Wrong answers | No diagnosis described | Every wrong choice comes from a named mistake |
 | After a mistake in practice | Not described | The same problem type returns once, three questions later |
 | Problems at the same level | Listed as future work | `tools/calibrate.mjs` estimates each one from real answers |
@@ -79,4 +79,6 @@ Updating after every answer helps most when ability is changing. The last row is
 }
 ```
 
-No license has been chosen for this code yet, so all rights are reserved. The Anuphan and Sriracha fonts are under the SIL Open Font License.
+## License
+
+The code is under the [MIT License](LICENSE). The Anuphan and Sriracha fonts are under the SIL Open Font License.

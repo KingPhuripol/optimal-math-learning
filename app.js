@@ -136,7 +136,7 @@ function summary(topic) {
   show(`
     <div class="bar"><button class="link" data-home>เลือกหัวข้ออื่น</button></div>
     <h1>${TOPICS[topic].name}: ตอนนี้อยู่ระดับ ${level}</h1>
-    <p class="lead">${LEVELS[level - 1].name} ${s.n <= PLACEMENT ? 'นี่เป็นค่าเริ่มต้นจากไม่กี่ข้อ ยิ่งฝึกยิ่งแม่นขึ้น' : `ตอบไปแล้ว ${s.n} ข้อ`}</p>
+    <p class="lead">${LEVELS[level - 1].name} ${s.n <= PLACEMENT ? `นี่เป็นค่าเริ่มต้นจากไม่กี่ข้อ ยิ่งฝึกยิ่งแม่นขึ้น${level === 4 ? ' ระดับ 5 จะเปิดเมื่อฝึกต่อแล้วยังตอบถูก' : ''}` : `ตอบไปแล้ว ${s.n} ข้อ`}</p>
     <div class="actions"><button class="main-btn" data-go>${s.n === PLACEMENT ? 'เริ่มฝึก' : 'ฝึกต่อ'}</button></div>
     <h2>ผลแต่ละระดับ</h2>
     <table class="tally"><tr><th scope="col">ระดับของโจทย์</th><th scope="col">ตอบถูก</th><th scope="col">ทำทั้งหมด</th></tr>
