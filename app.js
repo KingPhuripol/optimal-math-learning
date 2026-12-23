@@ -54,7 +54,7 @@ function home(focus) {
       return `<li><button data-topic="${k}"><b>${t.name}</b><span>${t.grade} ${t.note}</span><span class="go">${label}</span></button></li>`;
     }).join('')}</ul>
     <footer>
-      <p>รุ่นทดลอง โจทย์และคำอธิบายยังรอครูคณิตศาสตร์ตรวจ ความคืบหน้าเก็บไว้ในเบราว์เซอร์นี้เท่านั้น ไม่มีการส่งข้อมูลออกไป</p>
+      <p>โจทย์และคำอธิบายตรวจโดยผู้พัฒนา ซึ่งเป็นผู้ช่วยสอน (TA) วิชาคณิตศาสตร์ ยังไม่เคยทดลองกับนักเรียน ความคืบหน้าเก็บไว้ในเบราว์เซอร์นี้เท่านั้น ไม่มีการส่งข้อมูลออกไป</p>
       <p>OML (Optimal Mathematics Learning) พัฒนาต่อจาก<a href="https://doi.org/10.58459/icce.2025.6091">งานวิจัย ICCE 2025</a> <a href="https://github.com/KingPhuripol/optimal-math-learning">ดูโค้ดบน GitHub</a></p>
     </footer>`, null, focus ? 'h1' : '#none');
   on('[data-topic]', el => question(el.dataset.topic));

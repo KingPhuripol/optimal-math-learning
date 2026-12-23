@@ -12,7 +12,7 @@ Each problem type in `js/problems/` declares what Table 1 of the paper asks abou
 | 4 | 2-3 basic | No |
 | 5 | Advanced | Either |
 
-"Quick" and "advanced" are still judgements. They are ours and need a teacher's review.
+"Quick" and "advanced" are still judgements. They are ours, reviewed by the author, a mathematics teaching assistant, and not measured with students.
 
 ## Ability
 

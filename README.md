@@ -7,7 +7,7 @@ OML is a maths practice page for Thai lower-secondary students (ม.1-3). It fin
 <img src="docs/assets/practice.png" alt="A trigonometry question in Thai. The student subtracted two sides instead of using the Pythagorean theorem. The page names that mistake and shows three steps. At the right, a diver hangs at level 3 of 5 in a column of sea.">
 
 > **This is a new implementation, written in December 2026 from the published paper.**
-> It does not use the study's problem bank or student data. This version has not been tested with students, and its problems and explanations still need a maths teacher's review.
+> It does not use the study's problem bank or student data. The 30 problem types and their explanations were reviewed by the author, a mathematics teaching assistant. This version has not been tested with students.
 
 ## What changed since the paper
 
@@ -62,7 +62,7 @@ Updating after every answer helps most when ability is changing. The last row is
 
 ## Before using it with students
 
-1. Have a maths teacher review the 30 problem types, their levels and the named mistakes. Some types, such as variance, modular arithmetic and triangle area from sine, may go beyond the lower-secondary curriculum.
+1. Check that the problem types fit your class. Some, such as variance, modular arithmetic and triangle area from sine, may go beyond the lower-secondary curriculum.
 2. Collect answers. A student can download their own as a CSV file with no name in it. In simulation, about 300 students per topic gave useful estimates and 100 did not.
 3. Run `node tools/calibrate.mjs answers/*.csv`, with one file per student, and compare the estimated difficulties with the assumed ones.
 
